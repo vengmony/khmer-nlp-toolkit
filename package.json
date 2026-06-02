@@ -1,0 +1,45 @@
+{
+  "name": "khmer-nlp-toolkit",
+  "version": "1.0.0",
+  "description": "A zero-dependency, production-grade JavaScript toolkit for processing Khmer script: word segmentation, POS tagging, and text normalization.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch",
+    "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage",
+    "lint": "node scripts/lint.mjs",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "khmer",
+    "cambodian",
+    "nlp",
+    "tokenization",
+    "segmentation",
+    "pos-tagging",
+    "normalization",
+    "unicode",
+    "khmer-script",
+    "natural-language-processing"
+  ],
+  "author": "MiniMax Agent <noreply@example.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
